@@ -1,0 +1,891 @@
+[
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenRefreshView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenRefreshView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "AbstractBaseUser",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "PermissionsMixin",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "BaseUserManager",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "generics",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "generics",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "TaskCreateSerializer",
+        "importPath": "main.serializer.tasks",
+        "description": "main.serializer.tasks",
+        "isExtraImport": true,
+        "detail": "main.serializer.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterSerializer",
+        "importPath": "main.serializer.users",
+        "description": "main.serializer.users",
+        "isExtraImport": true,
+        "detail": "main.serializer.users",
+        "documentation": {}
+    },
+    {
+        "label": "UserSerializer",
+        "importPath": "main.serializer.users",
+        "description": "main.serializer.users",
+        "isExtraImport": true,
+        "detail": "main.serializer.users",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "CurrentUserView",
+        "importPath": "main.views.users",
+        "description": "main.views.users",
+        "isExtraImport": true,
+        "detail": "main.views.users",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterView",
+        "importPath": "main.views.users",
+        "description": "main.views.users",
+        "isExtraImport": true,
+        "detail": "main.views.users",
+        "documentation": {}
+    },
+    {
+        "label": "TaskCreateView",
+        "importPath": "main.views.tasks",
+        "description": "main.views.tasks",
+        "isExtraImport": true,
+        "detail": "main.views.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "config.asgi",
+        "description": "config.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "config.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-_u9e==ps#4mu!=4tvk@(#0pxgzda*q1$_f*3t!c!jnz*!#x0kl'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = [\n    \"localhost\",\n    \"127.0.0.1\",",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-_u9e==ps#4mu!=4tvk@(#0pxgzda*q1$_f*3t!c!jnz*!#x0kl'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = [\n    \"localhost\",\n    \"127.0.0.1\",\n    \"10.0.2.2\",\n]\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(days=1),    # Access token valid for 1 day",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = [\n    \"localhost\",\n    \"127.0.0.1\",\n    \"10.0.2.2\",\n]\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(days=1),    # Access token valid for 1 day\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=7),   # Refresh token valid for 7 days\n}",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "ALLOWED_HOSTS = [\n    \"localhost\",\n    \"127.0.0.1\",\n    \"10.0.2.2\",\n]\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(days=1),    # Access token valid for 1 day\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=7),   # Refresh token valid for 7 days\n}\n# Application definition",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SIMPLE_JWT",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "SIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(days=1),    # Access token valid for 1 day\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=7),   # Refresh token valid for 7 days\n}\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'rest_framework_simplejwt',\n    'rest_framework',\n    'main'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_USER_MODEL",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "AUTH_USER_MODEL = 'main.User'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'rest_framework_simplejwt.authentication.JWTAuthentication',\n    ),\n    'DEFAULT_PERMISSION_CLASSES': (\n        'rest_framework.permissions.IsAuthenticated',\n    ),\n}\nMIDDLEWARE = [",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'rest_framework_simplejwt.authentication.JWTAuthentication',\n    ),\n    'DEFAULT_PERMISSION_CLASSES': (\n        'rest_framework.permissions.IsAuthenticated',\n    ),\n}\nMIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'config.urls'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "ROOT_URLCONF = 'config.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',\n                'django.contrib.messages.context_processors.messages',",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'config.wsgi.application'\n# Database\n# https://docs.djangoproject.com/en/5.2/ref/settings/#databases\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.mysql',\n        'NAME': 'city_technical_project',\n        'USER': 'root',\n        'PASSWORD': 'Davodavo1996#',\n        'HOST': 'localhost',",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.mysql',\n        'NAME': 'city_technical_project',\n        'USER': 'root',\n        'PASSWORD': 'Davodavo1996#',\n        'HOST': 'localhost',\n        'PORT': '3306',\n    }\n}",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "STATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_AUTO_FIELD",
+        "kind": 5,
+        "importPath": "config.settings",
+        "description": "config.settings",
+        "peekOfCode": "DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "config.urls",
+        "description": "config.urls",
+        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    # JWT auth token endpoints\n    path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),\n    path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),\n    # Your app's API urls\n    path('api/', include('main.urls')),\n]",
+        "detail": "config.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "config.wsgi",
+        "description": "config.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "config.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "main.migrations.0001_initial",
+        "description": "main.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        ('auth', '0012_alter_user_first_name_max_length'),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='Entity',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),",
+        "detail": "main.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "EntityType",
+        "kind": 6,
+        "importPath": "main.models.entities",
+        "description": "main.models.entities",
+        "peekOfCode": "class EntityType(models.Model):\n    name = models.CharField(max_length=100, unique=True)\n    description = models.TextField(blank=True)\n    created_at = models.DateTimeField(auto_now_add=True)\n    updated_at = models.DateTimeField(auto_now=True)\n    def __str__(self):\n        return self.name\nclass Entity(models.Model):\n    unique_code = models.CharField(max_length=100, unique=True)\n    name = models.CharField(max_length=255)",
+        "detail": "main.models.entities",
+        "documentation": {}
+    },
+    {
+        "label": "Entity",
+        "kind": 6,
+        "importPath": "main.models.entities",
+        "description": "main.models.entities",
+        "peekOfCode": "class Entity(models.Model):\n    unique_code = models.CharField(max_length=100, unique=True)\n    name = models.CharField(max_length=255)\n    lat = models.DecimalField(max_digits=10, decimal_places=8, null=True, blank=True)\n    lng = models.DecimalField(max_digits=11, decimal_places=8, null=True, blank=True)\n    entity_type = models.ForeignKey(EntityType, on_delete=models.SET_NULL, null=True, related_name='entities')\n    created_at = models.DateTimeField(auto_now_add=True)\n    updated_at = models.DateTimeField(auto_now=True)\n    def __str__(self):\n        return self.name",
+        "detail": "main.models.entities",
+        "documentation": {}
+    },
+    {
+        "label": "Priority",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class Priority(models.Model):\n    id = models.AutoField(primary_key=True)\n    name = models.CharField(max_length=50, unique=True)\n    color = models.CharField(max_length=20)  # For example: \"#FF0000\"\n    def __str__(self):\n        return self.name\nclass TaskStatus(models.TextChoices):\n    NEW = \"new\", \"New\"\n    IN_PROGRESS = \"in_progress\", \"In Progress\"\n    PENDING = \"pending\", \"Pending\"",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "TaskStatus",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class TaskStatus(models.TextChoices):\n    NEW = \"new\", \"New\"\n    IN_PROGRESS = \"in_progress\", \"In Progress\"\n    PENDING = \"pending\", \"Pending\"\n    COMPLETED = \"completed\", \"Completed\"\n    REJECTED = \"rejected\", \"Rejected\"\nclass Task(models.Model):\n    id = models.AutoField(primary_key=True)\n    created_by = models.ForeignKey(\"User\", on_delete=models.CASCADE, related_name=\"created_tasks\")\n    entity = models.ForeignKey(\"Entity\", on_delete=models.CASCADE, related_name=\"tasks\")",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "Task",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class Task(models.Model):\n    id = models.AutoField(primary_key=True)\n    created_by = models.ForeignKey(\"User\", on_delete=models.CASCADE, related_name=\"created_tasks\")\n    entity = models.ForeignKey(\"Entity\", on_delete=models.CASCADE, related_name=\"tasks\")\n    title = models.CharField(max_length=255)\n    description = models.TextField()\n    priority = models.ForeignKey(\"Priority\", on_delete=models.SET_NULL, null=True, blank=True)\n    current_status = models.ForeignKey(\"TaskStatusHistory\", on_delete=models.SET_NULL, null=True, blank=True, related_name=\"current_tasks\")\n    current_handler = models.ForeignKey(\"User\", on_delete=models.SET_NULL, null=True, blank=True, related_name=\"assigned_tasks\")\n    created_at = models.DateTimeField(auto_now_add=True)",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "TaskStatusHistory",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class TaskStatusHistory(models.Model):\n    id = models.AutoField(primary_key=True)\n    task = models.ForeignKey(Task, on_delete=models.CASCADE, related_name=\"status_history\")\n    status = models.CharField(max_length=20, choices=TaskStatus.choices)\n    color = models.CharField(max_length=20, blank=True, null=True)\n    changed_by = models.ForeignKey(\"User\", on_delete=models.SET_NULL, null=True)\n    changed_at = models.DateTimeField(auto_now_add=True)\n    def __str__(self):\n        return f\"{self.task.title} → {self.status}\"\nclass ItemStatus(models.TextChoices):",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "ItemStatus",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class ItemStatus(models.TextChoices):\n    PENDING = \"pending\", \"Pending\"\n    APPROVED = \"approved\", \"Approved\"\n    DELIVERED = \"delivered\", \"Delivered\"\n    REJECTED = \"rejected\", \"Rejected\"\nclass Unit(models.TextChoices):\n    PCS = \"pcs\", \"Pieces\"\n    KG = \"kg\", \"Kilograms\"\n    METER = \"meter\", \"Meters\"\n    LITER = \"liter\", \"Liters\"",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "Unit",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class Unit(models.TextChoices):\n    PCS = \"pcs\", \"Pieces\"\n    KG = \"kg\", \"Kilograms\"\n    METER = \"meter\", \"Meters\"\n    LITER = \"liter\", \"Liters\"\n    BOX = \"box\", \"Box\"\n    PACK = \"pack\", \"Pack\"\nclass TaskRequiredItem(models.Model):\n    id = models.AutoField(primary_key=True)\n    task = models.ForeignKey(Task, on_delete=models.CASCADE, related_name=\"required_items\")",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "TaskRequiredItem",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class TaskRequiredItem(models.Model):\n    id = models.AutoField(primary_key=True)\n    task = models.ForeignKey(Task, on_delete=models.CASCADE, related_name=\"required_items\")\n    name = models.CharField(max_length=255)\n    quantity = models.PositiveIntegerField(default=1)\n    unit = models.CharField(\n        max_length=20,\n        choices=Unit.choices,\n        default=Unit.PCS,\n        blank=True,",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "TaskFileType",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class TaskFileType(models.TextChoices):\n    IMAGE = \"image\", \"Image\"\n    VIDEO = \"video\", \"Video\"\n    PDF = \"pdf\", \"PDF\"\n    DOCUMENT = \"document\", \"Document\"\n    OTHER = \"other\", \"Other\"\nclass TaskFile(models.Model):\n    id = models.AutoField(primary_key=True)\n    file = models.FileField(upload_to=\"task_files/\")\n    file_type = models.CharField(",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "TaskFile",
+        "kind": 6,
+        "importPath": "main.models.tasks",
+        "description": "main.models.tasks",
+        "peekOfCode": "class TaskFile(models.Model):\n    id = models.AutoField(primary_key=True)\n    file = models.FileField(upload_to=\"task_files/\")\n    file_type = models.CharField(\n        max_length=20,\n        choices=TaskFileType.choices,\n        default=TaskFileType.OTHER\n    )\n    task = models.ForeignKey(\"Task\", on_delete=models.CASCADE, null=True, blank=True, related_name=\"files\")\n    required_item = models.ForeignKey(\"TaskRequiredItem\", on_delete=models.CASCADE, null=True, blank=True, related_name=\"files\")",
+        "detail": "main.models.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "CustomUserManager",
+        "kind": 6,
+        "importPath": "main.models.users",
+        "description": "main.models.users",
+        "peekOfCode": "class CustomUserManager(BaseUserManager):\n    def create_user(self, email, employee_id, password=None, **extra_fields):\n        if not email:\n            raise ValueError('Email must be provided')\n        if not employee_id:\n            raise ValueError('Employee ID must be provided')\n        email = self.normalize_email(email)\n        user = self.model(email=email, employee_id=employee_id, **extra_fields)\n        user.set_password(password)\n        user.save(using=self._db)",
+        "detail": "main.models.users",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "main.models.users",
+        "description": "main.models.users",
+        "peekOfCode": "class User(AbstractBaseUser, PermissionsMixin):\n    ROLE_CHOICES = [\n        ('worker', 'Worker'),\n        ('support', 'Support'),\n        ('finance', 'Finance'),\n        ('admin', 'Admin'),\n    ]\n    id = models.BigAutoField(primary_key=True)\n    employee_id = models.CharField(max_length=50, unique=True)\n    email = models.EmailField(unique=True)",
+        "detail": "main.models.users",
+        "documentation": {}
+    },
+    {
+        "label": "TaskCreateSerializer",
+        "kind": 6,
+        "importPath": "main.serializer.tasks",
+        "description": "main.serializer.tasks",
+        "peekOfCode": "class TaskCreateSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Task\n        fields = ['title', 'description', 'priority', 'entity', 'current_handler', 'expected_finish']\n    def create(self, validated_data):\n        request = self.context.get('request')\n        user = request.user if request else None\n        validated_data['created_by'] = user\n        # Create the Task instance\n        task = super().create(validated_data)",
+        "detail": "main.serializer.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterSerializer",
+        "kind": 6,
+        "importPath": "main.serializer.users",
+        "description": "main.serializer.users",
+        "peekOfCode": "class RegisterSerializer(serializers.ModelSerializer):\n    password = serializers.CharField(write_only=True)\n    class Meta:\n        model = User\n        fields = ['email', 'employee_id', 'name', 'surname', 'password', 'phone', 'role']\n    def create(self, validated_data):\n        password = validated_data.pop('password')\n        user = User(**validated_data)\n        user.set_password(password)\n        user.save()",
+        "detail": "main.serializer.users",
+        "documentation": {}
+    },
+    {
+        "label": "UserSerializer",
+        "kind": 6,
+        "importPath": "main.serializer.users",
+        "description": "main.serializer.users",
+        "peekOfCode": "class UserSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = User\n        fields = ['id', 'email', 'employee_id', 'name', 'surname', 'phone', 'role']",
+        "detail": "main.serializer.users",
+        "documentation": {}
+    },
+    {
+        "label": "TaskCreateView",
+        "kind": 6,
+        "importPath": "main.views.tasks",
+        "description": "main.views.tasks",
+        "peekOfCode": "class TaskCreateView(generics.CreateAPIView):\n    queryset = Task.objects.all()\n    serializer_class = TaskCreateSerializer\n    permission_classes = [IsAuthenticated]\n    def get_serializer_context(self):\n        context = super().get_serializer_context()\n        context['request'] = self.request\n        return context\n    def create(self, request, *args, **kwargs):\n        serializer = self.get_serializer(data=request.data)",
+        "detail": "main.views.tasks",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterView",
+        "kind": 6,
+        "importPath": "main.views.users",
+        "description": "main.views.users",
+        "peekOfCode": "class RegisterView(generics.CreateAPIView):\n    serializer_class = RegisterSerializer\n    permission_classes = [AllowAny]\n    def create(self, request, *args, **kwargs):\n        serializer = self.get_serializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        user = serializer.save()\n        refresh = RefreshToken.for_user(user)\n        access = refresh.access_token\n        return Response({",
+        "detail": "main.views.users",
+        "documentation": {}
+    },
+    {
+        "label": "CurrentUserView",
+        "kind": 6,
+        "importPath": "main.views.users",
+        "description": "main.views.users",
+        "peekOfCode": "class CurrentUserView(APIView):\n    permission_classes = [IsAuthenticated]\n    def get(self, request):\n        user = request.user\n        serializer = UserSerializer(user)\n        return Response({\n            \"success\": True,\n            \"data\": serializer.data\n        }, status=status.HTTP_200_OK)",
+        "detail": "main.views.users",
+        "documentation": {}
+    },
+    {
+        "label": "EntityTypeAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class EntityTypeAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'description', 'created_at', 'updated_at')\n    search_fields = ('name',)\n    list_filter = ('created_at', 'updated_at')\n    ordering = ('name',)\n@admin.register(Entity)\nclass EntityAdmin(admin.ModelAdmin):\n    list_display = ('id', 'unique_code', 'name', 'entity_type', 'lat', 'lng', 'created_at')\n    search_fields = ('unique_code', 'name')\n    list_filter = ('entity_type', 'created_at')",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "EntityAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class EntityAdmin(admin.ModelAdmin):\n    list_display = ('id', 'unique_code', 'name', 'entity_type', 'lat', 'lng', 'created_at')\n    search_fields = ('unique_code', 'name')\n    list_filter = ('entity_type', 'created_at')\n    raw_id_fields = ('entity_type',)\n@admin.register(User)\nclass UserAdmin(admin.ModelAdmin):\n    list_display = ('id', 'employee_id', 'name', 'surname', 'email', 'phone', 'role', 'entity', 'created_at')\n    search_fields = ('employee_id', 'name', 'surname', 'email')\n    list_filter = ('role', 'entity', 'created_at')",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "UserAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class UserAdmin(admin.ModelAdmin):\n    list_display = ('id', 'employee_id', 'name', 'surname', 'email', 'phone', 'role', 'entity', 'created_at')\n    search_fields = ('employee_id', 'name', 'surname', 'email')\n    list_filter = ('role', 'entity', 'created_at')\n    raw_id_fields = ('entity',)\n@admin.register(Priority)\nclass PriorityAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'color')\n    search_fields = ('name',)\n@admin.register(Task)",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "PriorityAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class PriorityAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'color')\n    search_fields = ('name',)\n@admin.register(Task)\nclass TaskAdmin(admin.ModelAdmin):\n    list_display = ('id', 'title', 'created_by', 'entity', 'priority', 'current_status', 'current_handler', 'created_at', 'expected_finish')\n    search_fields = ('title', 'description')\n    list_filter = ('priority', 'created_at', 'expected_finish')\n    raw_id_fields = ('created_by', 'entity', 'priority', 'current_status', 'current_handler')\n@admin.register(TaskStatusHistory)",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TaskAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class TaskAdmin(admin.ModelAdmin):\n    list_display = ('id', 'title', 'created_by', 'entity', 'priority', 'current_status', 'current_handler', 'created_at', 'expected_finish')\n    search_fields = ('title', 'description')\n    list_filter = ('priority', 'created_at', 'expected_finish')\n    raw_id_fields = ('created_by', 'entity', 'priority', 'current_status', 'current_handler')\n@admin.register(TaskStatusHistory)\nclass TaskStatusHistoryAdmin(admin.ModelAdmin):\n    list_display = ('id', 'task', 'status', 'color', 'changed_by', 'changed_at')\n    search_fields = ('task__title', 'status')\n    list_filter = ('status', 'changed_at')",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TaskStatusHistoryAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class TaskStatusHistoryAdmin(admin.ModelAdmin):\n    list_display = ('id', 'task', 'status', 'color', 'changed_by', 'changed_at')\n    search_fields = ('task__title', 'status')\n    list_filter = ('status', 'changed_at')\n    raw_id_fields = ('task', 'changed_by')\n@admin.register(TaskRequiredItem)\nclass TaskRequiredItemAdmin(admin.ModelAdmin):\n    list_display = ('id', 'task', 'name', 'quantity', 'unit', 'status', 'created_at')\n    list_filter = ('status', 'task')\n    search_fields = ('name', 'task__id')",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TaskRequiredItemAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class TaskRequiredItemAdmin(admin.ModelAdmin):\n    list_display = ('id', 'task', 'name', 'quantity', 'unit', 'status', 'created_at')\n    list_filter = ('status', 'task')\n    search_fields = ('name', 'task__id')\n    ordering = ('-created_at',)\n@admin.register(TaskFile)\nclass TaskFileAdmin(admin.ModelAdmin):\n    list_display = ('id', 'file_type', 'file', 'task', 'required_item', 'uploaded_by', 'uploaded_at')\n    list_filter = ('file_type', 'uploaded_at')\n    search_fields = ('file', 'task__title', 'required_item__name', 'uploaded_by__name')",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TaskFileAdmin",
+        "kind": 6,
+        "importPath": "main.admin",
+        "description": "main.admin",
+        "peekOfCode": "class TaskFileAdmin(admin.ModelAdmin):\n    list_display = ('id', 'file_type', 'file', 'task', 'required_item', 'uploaded_by', 'uploaded_at')\n    list_filter = ('file_type', 'uploaded_at')\n    search_fields = ('file', 'task__title', 'required_item__name', 'uploaded_by__name')\n    ordering = ('-uploaded_at',)",
+        "detail": "main.admin",
+        "documentation": {}
+    },
+    {
+        "label": "MainConfig",
+        "kind": 6,
+        "importPath": "main.apps",
+        "description": "main.apps",
+        "peekOfCode": "class MainConfig(AppConfig):\n    default_auto_field = 'django.db.models.BigAutoField'\n    name = 'main'",
+        "detail": "main.apps",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "main.urls",
+        "description": "main.urls",
+        "peekOfCode": "urlpatterns = [\n    # AUTH\n    path('register/', RegisterView.as_view(), name='register'),\n    path('login/', TokenObtainPairView.as_view(), name='token_obtain_pair'),   # login\n    path('token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),\n    # TASKS\n    path('tasks/create/', TaskCreateView.as_view(), name='task-create'),\n    # USER\n    path('user/current_user/', CurrentUserView.as_view(), name='current-user'),\n]",
+        "detail": "main.urls",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]

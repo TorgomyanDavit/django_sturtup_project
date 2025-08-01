@@ -1,0 +1,52 @@
+---- install virtualenv ----
+1 =>    pip3 install virtualenv
+2 =>    virtualenv name
+3 =>    source venv/Scripts/activate | activate env file or  ./Scripts/activate
+3 =>    source venv/Scripts/activate | activate env file or  ./Scripts/activate
+3 =>    source venv/bin/activate | activate env file or  ./Scripts/activate
+4 =>    deactivate
+5 =>    pip3 list
+5 =>    which python | Get-Command python
+
+---- create package json txt ----
+1   =>  pip freeze > requirements.txt
+2   =>  pip install -r requirements.txt
+
+--- python --version is -----
+3.12
+
+--- project run on server comand guid---
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+sudo ss -tulnp | grep gunicor /* show port that run on server and pin id */
+sudo systemctl list-units --type=service | grep gunicorn /*get all gunicorn runing project name */
+sudo systemctl restart gunicorn_CityMissingProducts.service /* restart gunocornv current runing file*/
+sudo systemctl status gunicorn_CityMissingProducts.service 
+sudo systemctl enable gunicorn_CityMissingProducts.service /* To make sure Gunicorn starts automatically after a system reboot:*/
+sudo systemctl stop gunicorn_CityMissingProducts.service
+sudo systemctl start gunicorn_CityMissingProducts.service
+sudo journalctl -u gunicorn_CityMissingProducts.service -f /* For real-time logs: */
+
+
+/* all scrypts comand */
+kill id
+
+pgrep -af run_make_product_online_bot.py
+sudo systemctl restart run_bot /* restart bot */
+
+
+
+
+ps aux | grep run_make_product_online_bot.py /* find all runing pid on that scrypts */
+pkill -f run_make_product_online_bot.py /* This will terminate the running bot and any other instances of run_bot.py without needing to manually identify and kill individual process IDs (PIDs). */
+nohup python run_make_product_online_bot.py > run_make_product_online_bot.log 2>&1 &   /* this is create new insatnce for it */
+sudo systemctl restart gunicorn_CityMissingProducts.service 
+sudo journalctl -u gunicorn_CityMissingProducts.service -f
+
+
+ps aux | grep run_bot.py
+pkill -f run_bot.py 
+nohup python run_bot.py > run_bot.log 2>&1 &
+sudo systemctl restart gunicorn_CityMissingProducts.service
+sudo journalctl -u gunicorn_CityMissingProducts.service -f
